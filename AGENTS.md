@@ -20,3 +20,4 @@ Single unified Super Agent workspace inside `D:\Projects\MediaHub\` overseeing a
 - Unified Plugin Gateway: `D:\Projects\MediaHub\MediaHub` (`MediaHub.server`, `MediaHub/plugins.json`).
 - Never create separate `*-superagent` copies inside individual MediaHub app folders; all MediaHub superagent work stays here.
 - Keep each underlying app's `.venv`, Git repository, and safety rules (Private YouTube uploads only, zero paid promotion, face-free Sahabah visuals, H.264 intermediate / H.265 final) strictly intact.
+- **Post-YouTube Google Drive Backup & Local Cleanup (MANDATORY):** After any video is uploaded to YouTube, immediately upload that video to Google Drive (matching series/category folder), verify its Drive file ID and byte size, and delete the local copy once Drive backup (and any pending Instagram upload) is complete. Keep videos locally while work or upload is still pending.
